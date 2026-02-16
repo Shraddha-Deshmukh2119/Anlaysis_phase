@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="3.301" tests="4" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="sonar.projectName" value="Calculator-TestNG-JaCoCo"/>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sonar.host.url" value="http://localhost:9000"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="D:\Users\dshraddh\Springboot\calculator_tesing\target\test-classes;D:\Users\dshraddh\Springboot\calculator_tesing\target\classes;D:\Users\dshraddh\.m2\repository\org\testng\testng\7.9.0\testng-7.9.0.jar;D:\Users\dshraddh\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;D:\Users\dshraddh\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;D:\Users\dshraddh\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="D:\Program Files\Java\jdk-21.0.10\bin"/>
+    <property name="sun.java.command" value="D:\Users\dshraddh\AppData\Local\Temp\surefire10158456884018277610\surefirebooter-20260215171134076_3.jar D:\Users\dshraddh\AppData\Local\Temp\surefire10158456884018277610 2026-02-15T17-11-33_461-jvmRun1 surefire-20260215171134076_1tmp surefire_0-20260215171134076_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="D:\Users\dshraddh\Springboot\calculator_tesing\target\test-classes;D:\Users\dshraddh\Springboot\calculator_tesing\target\classes;D:\Users\dshraddh\.m2\repository\org\testng\testng\7.9.0\testng-7.9.0.jar;D:\Users\dshraddh\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;D:\Users\dshraddh\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;D:\Users\dshraddh\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="D:\Users\dshraddh"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-01-20"/>
+    <property name="java.home" value="D:\Program Files\Java\jdk-21.0.10"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="D:\Users\dshraddh\Springboot\calculator_tesing"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="D:\Users\dshraddh\AppData\Local\Temp\surefire10158456884018277610\surefirebooter-20260215171134076_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.10+8-LTS-217"/>
+    <property name="user.name" value="dshraddh"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="D:\Users\dshraddh\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="D:\Users\dshraddh\AppData\Local\Temp\"/>
+    <property name="sonar.token" value="squ_d4af702d1d8d78df44a36341012cf8be25814fa7"/>
+    <property name="java.version" value="21.0.10"/>
+    <property name="user.dir" value="D:\Users\dshraddh\Springboot\calculator_tesing"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="sonar.projectKey" value="calculator-testng-jacoco"/>
+    <property name="java.library.path" value="D:\Program Files\Java\jdk-21.0.10\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;d:\Users\dshraddh\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;d:\Users\dshraddh\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;D:\Users\dshraddh\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\gradle\latest\bin;D:\Users\dshraddh\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\maven\latest\bin;D:\Program Files\Java\jdk-21.0.10\bin;D:\Users\dshraddh\AppData\Local\Python\bin\;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\Amazon\cfn-bootstrap\;D:\Program Files\Java\jdk-21.0.10\bin;D:\apache-maven-3.9.12\bin;D:\Program Files\Git\bin;D:\Program Files\Git\cmd;D:\Users\dshraddh\AppData\Local\Programs\Python\Python314\Scripts\;D:\Users\dshraddh\AppData\Local\Python\bin\python.exe;D:\Program Files\Java\jdk-21.0.10\bin;D:\Users\dshraddh\AppData\Local\Programs\Python\Python313\Scripts\;D:\Users\dshraddh\AppData\Local\Programs\Python\Python313\;D:\Users\dshraddh\AppData\Local\Programs\Python\Python314\Scripts\;D:\Users\dshraddh\AppData\Local\Programs\Python\Python314\;D:\Users\dshraddh\AppData\Local\Programs\Python\Launcher\;D:\Users\dshraddh\AppData\Local\Microsoft\WindowsApps;D:\Users\dshraddh\AppData\Local\Programs\Microsoft VS Code\bin;D:\Program Files\Git\cmd;D:\Users\dshraddh\AppData\Local\Python\bin;d:\Users\dshraddh\.vscode\extensions\vscjava.vscode-java-debug-0.58.5\bundled\scripts\noConfigScripts;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.10+8-LTS-217"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="testAddition" classname="com.demo.CalculatorTest" time="0.027">
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+]]></system-err>
+  </testcase>
+  <testcase name="testDivision" classname="com.demo.CalculatorTest" time="0.004"/>
+  <testcase name="testSubtraction" classname="com.demo.CalculatorTest" time="0.004"/>
+  <testcase name="testDivideByZero" classname="com.demo.CalculatorTest" time="0.003"/>
+</testsuite>

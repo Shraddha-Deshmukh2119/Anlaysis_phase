@@ -1,0 +1,6 @@
+projectKey=calculator-testng-jacoco
+serverUrl=http://localhost:9000
+serverVersion=26.2.0.119303
+dashboardUrl=http://localhost:9000/dashboard?id=calculator-testng-jacoco
+ceTaskId=9016fda7-ce5b-444b-b3e5-8af767ba1d50
+ceTaskUrl=http://localhost:9000/api/ce/task?id=9016fda7-ce5b-444b-b3e5-8af767ba1d50
